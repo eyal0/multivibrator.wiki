@@ -35,12 +35,12 @@ roller with slow, delibrate motions: ![roller](http://www.theschoolprintshop.co.
 
 Don't use the roller directly on the cellophane because it will stick to it.  Better to roll on to the transparencies.  Don't worry about alignment, just try to get a very thin, very even coat.
 
-Now put the whole thing in a menu holder: ![menu holder](http://beta.spafield.co.uk/wp-content/uploads/2015/04/spafield_packshot_05_B.jpg)
+Now put the whole thing in a menu holder: ![menu holder](https://is.alicdn.com/img/pb/124/633/090/1090633124_167.jpg)
 
-Try to line the mask up with the paint as best as you can.  The menu holder should keep it from moving around when you're done.  If you have a binder clip, you can also clip the menu holder's open side.
+Line the mask up with the PCB as best as you can.  The menu holder should keep it from moving around when you're done.  If you have a binder clip, you can also clip the menu holder's open side.
 
-Now expose to the sun.  In the summer I use 30 minutes.  Try to aim the board so that the sun's ray will be perpendicular to the board.  (It's not too important.)  If you take it out of the sun too soon, the paint might not harden.  If you take it out too late, you risk hardening paint where the sun creeps in under the mask.  In practice, it's pretty forgiving and will work out fine.
+Now expose to the sun.  In the summer I use 30 minutes.  Try to aim the board so that the sun's ray will be perpendicular to the board.  (It's to keep the sun from creeping under the mask from the sides.)  If you take it out of the sun too soon, the paint might not harden.  If you take it out too late, you risk hardening paint where the sun creeps in under the mask.  In practice, it's pretty forgiving and will work out fine.
 
-Take it out, remove the mask, and peel the cellophane carefully.  Now wash it.  First rinse off as much paint as you can with water in the sink.  The goal is to get the loose paint off.  There might be chunks as the sides of the board, scrub at them with a paper towel.  Next, lay the board in a tray of acetone and scrub some more.  The paint won't come off, you don't need to be delicate.  Make sure that all the pads are exposed.  Alternate bewteen rinsing under the tap and bathing in acetone until no more will come off.  Don't forget to clean both sides of the board.  You can save light-green acetone for reuse.
+Take it out, remove the mask, and peel the cellophane slowly.  Now wash it.  First rinse off as much paint as you can with water in the sink.  The goal is to get the loose paint off.  There might be chunks as the sides of the board, scrub at them with a paper towel.  Next, lay the board in a tray of acetone and scrub some more.  The paint won't come off, you don't need to be delicate.  Make sure that all the pads are exposed.  Alternate bewteen rinsing under the tap and bathing in acetone until no more will come off.  Don't forget to clean both sides of the board.  You can save light-green acetone for reuse.
 
 Finally, put the board back out in the sun to bake with no mask.  This is just to completely dry up all the paint so that you can handle it without getting your hands dirty.  Go for as long as you like.
