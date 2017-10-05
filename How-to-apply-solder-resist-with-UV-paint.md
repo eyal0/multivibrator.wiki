@@ -14,7 +14,7 @@ If you're mask is fine then print on to a transparency.  If your mask fits twice
 
 Now cut the transparency with as much margin as possible.  Line them up and attach them together with tape.  You can trim one a little smaller than the other if it helps to tape them.  If you do it soon after you pull the transparency out of the printer, the transparency will still have the static charge from the laser printing process and the two will stick together somewhat, making it easier to line up and tape.
 
-You need cellophane, the kind that a florist uses to wrap flowers.  UV paint won't stick to cellophane like it does to transparency so later when you peel the cellophane, the UV paint will stay on the board and not crumble off on to the transparency.  Cellophane is keep to getting a good PCB.
+You need cellophane, the kind that a florist uses to wrap flowers.  UV paint won't stick to cellophane like it does to transparency so later when you peel the cellophane, the UV paint will stay on the board and not crumble off on to the transparency.  Cellophane is key to getting a good PCB.
 
 Now you'll put a dab of UV-curing paint on the copper side of the board.  ![UV paint](http://s4.electrodragon.com/wp-content/uploads/2012/07/PCB-UV-Curable-Solder-Mask-Repairing-Paint-Green-Varnish.jpg)
 
@@ -22,8 +22,8 @@ You can work in a room with florescent lights, the UV paint won't cure while you
 
 Now we'll build the sandwich.  The layers are:
 
-* Solder mask on transparency, lasered side (#1)
-* Solder mask on transparency, lasered side (#2)
+* Solder mask on transparency, lasered side down (#1)
+* Solder mask on transparency, lasered side down (#2)
 * Cellophane, big enough to keep paint off the masks
 * Green UV curing Paint
 * PCB with copper-side toward the paint
