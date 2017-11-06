@@ -5,6 +5,6 @@ This goes over the process and tools needed to make a working PCB using a CNC ro
 # Steps overview:
 1. Design the circuit and PCB in KiCad.
 2. CNC the PCB traces and outline.
-3. Paint the PCB green.
+3. [Paint the PCB green](../How-to-apply-solder-resist-with-UV-paint).
 4. Drill the PCB.
 5. Apply silkscreen.
