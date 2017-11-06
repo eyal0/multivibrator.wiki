@@ -30,7 +30,7 @@ Now we'll build the sandwich.  The layers are:
 * Cellophane, big enough to keep paint off the table
 
 Next you want to smooth out the paint to get a very thin coat on the board, hopefully without bubbles.  You can use the edge of a credit card but it's best to use a 
-roller with slow, delibrate motions: ![roller](http://www.theschoolprintshop.co.uk/images/qycuKSwsJY4PlV3_3oxRw_GtGtMf/Rubber-Roller-photowell-.jpg)
+roller with slow, deliberate motions: ![roller](https://ae01.alicdn.com/kf/HTB1.qHwQVXXXXbkapXXq6xXFXXXi/HOT-font-b-rubber-b-font-font-b-roller-b-font-15cm-Heavy-Duty-Hard-font.jpg)
 
 Don't use the roller directly on the cellophane because they will stick together.  Better to roll on to the transparencies.  Don't worry about alignment yet, just try to get a very thin, very even coat.
 
